@@ -8,9 +8,9 @@ Create Animation: _Animate_Inv_Pdlm()_
     
    
 **Controller:**   
-1- State Feedback Control with Animation:              _Ctrlr_Inv_Pdlm.m  _   
-2- Servo Integrator for tracking desired trajectory:   _Servo_Integrator_Inv_Pdlm.m _    
-3- Servo feed-forward for tracking desired trajectory: _Servo_FeedForward_Inv_Pdlm.m _   
+1- State Feedback Control with Animation:              _Ctrlr_Inv_Pdlm.m_   
+2- Servo Integrator for tracking desired trajectory:   _Servo_Integrator_Inv_Pdlm.m_    
+3- Servo feed-forward for tracking desired trajectory: _Servo_FeedForward_Inv_Pdlm.m_   
 4- LQR(Optimal State Feedback Control):                _LQR_Inv_Pdlm.m_      
                                     
 **Observer:**                      
